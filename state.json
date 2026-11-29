@@ -121,7 +121,10 @@
     "18ZS3d1DW8zYy5AGAgItwXwkFNNaqaD5C",
     "1F1N_y6hy_ZUtKtmnpNRHk10nxXNxzg0m",
     "18un8DL4yor2iNQpQBvW8m0XE3UwHzNYN",
-    "122piP3JxkmjE0Brs4T-PzzLIpRBgVBBI"
+    "122piP3JxkmjE0Brs4T-PzzLIpRBgVBBI",
+    "1ys7OobhRpse4ck3V04_GGVQjN-vYNCij",
+    "1TjUcsjhJFDU3VudswQoxKTJ867KXZvv9",
+    "13GcIu_H07KPESOyVvBTMH4aIoYJP9wWt"
   ],
   "postedFilenames": [
     "sunflower_2026-10-13.jpg",
@@ -244,9 +247,12 @@
     "pecan_pie_tartlet_2026-11-25.jpg",
     "arctic_narwhal_tusk_2026-11-27.jpg",
     "vintage_double_decker_bus_2026-11-28.jpg",
-    "ceramic_teapot_still_life_2026-11-28.jpg"
+    "ceramic_teapot_still_life_2026-11-28.jpg",
+    "chibi_moon_moth_spirit_2026-11-29.jpg",
+    "chibi_forest_faun_2026-11-29.jpg",
+    "antique_brass_balance_scale_2026-11-28.jpg"
   ],
-  "lastUpdated": "2026-11-28T20:08:19.112Z",
+  "lastUpdated": "2026-11-29T20:34:38.556Z",
   "postedSubjects": [
     "Sunflower",
     "Kitten",
@@ -368,7 +374,10 @@
     "Pecan Pie Tartlet",
     "Arctic Narwhal Tusk",
     "Vintage Double Decker Bus",
-    "Ceramic Teapot Still Life"
+    "Ceramic Teapot Still Life",
+    "Chibi Moon Moth Spirit",
+    "Chibi Forest Faun",
+    "Antique Brass Balance Scale"
   ],
   "history": [
     {
@@ -1458,7 +1467,34 @@
       "fb_post_id": "122117571771508656",
       "scheduled_for": "11/28/2026, 10:30:00 PM",
       "comment_posted": true
+    },
+    {
+      "date": "2026-11-29T20:34:29.136Z",
+      "subject": "Chibi Moon Moth Spirit",
+      "filename": "chibi_moon_moth_spirit_2026-11-29.jpg",
+      "driveFileId": "1ys7OobhRpse4ck3V04_GGVQjN-vYNCij",
+      "fb_post_id": "1298820806658884_122117779173508656",
+      "scheduled_for": "LIVE (Morning)",
+      "comment_posted": true
+    },
+    {
+      "date": "2026-11-29T20:34:34.047Z",
+      "subject": "Chibi Forest Faun",
+      "filename": "chibi_forest_faun_2026-11-29.jpg",
+      "driveFileId": "1TjUcsjhJFDU3VudswQoxKTJ867KXZvv9",
+      "fb_post_id": "122117779287508656",
+      "scheduled_for": "11/29/2026, 10:34:18 PM",
+      "comment_posted": false
+    },
+    {
+      "date": "2026-11-29T20:34:38.556Z",
+      "subject": "Antique Brass Balance Scale",
+      "filename": "antique_brass_balance_scale_2026-11-28.jpg",
+      "driveFileId": "13GcIu_H07KPESOyVvBTMH4aIoYJP9wWt",
+      "fb_post_id": "122117779359508656",
+      "scheduled_for": "11/29/2026, 10:30:00 PM",
+      "comment_posted": false
     }
   ],
-  "lastPipelineDate": "2026-11-28"
+  "lastPipelineDate": "2026-11-29"
 }
