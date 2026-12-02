@@ -127,7 +127,10 @@
     "13GcIu_H07KPESOyVvBTMH4aIoYJP9wWt",
     "1rVlz_PI8s_OAT5yMDSeWYHpQGVqGlo32",
     "1KaZx3H_1cCVd8rou6ZG8TroRgG5ByNr4",
-    "1vkO5tbz8k3Y3m8-p-yDz8iKpZOvTxxTG"
+    "1vkO5tbz8k3Y3m8-p-yDz8iKpZOvTxxTG",
+    "1PB2YT56PMONqD73iHGM46l8dxvJhdBlN",
+    "1elPpzXk5f8_yqBz88Idsfy7trXTDp_M_",
+    "1GagfsdBQDyh0TJdL49kqmaJMOr7SzKES"
   ],
   "postedFilenames": [
     "sunflower_2026-10-13.jpg",
@@ -256,9 +259,12 @@
     "antique_brass_balance_scale_2026-11-28.jpg",
     "chibi_teacup_hippogriff_2026-11-29.jpg",
     "baby_sloth_branch_2026-11-30.jpg",
-    "winter_robin_holly_2026-11-30.jpg"
+    "winter_robin_holly_2026-11-30.jpg",
+    "gingerbread_latte_mug_2026-12-02.jpg",
+    "scarlet_poinsettia_pot_2026-12-01.jpg",
+    "burros_tail_succulent_2026-12-01.jpg"
   ],
-  "lastUpdated": "2026-12-01T11:08:10.009Z",
+  "lastUpdated": "2026-12-02T11:58:55.248Z",
   "postedSubjects": [
     "Sunflower",
     "Kitten",
@@ -386,7 +392,10 @@
     "Antique Brass Balance Scale",
     "Chibi Teacup Hippogriff",
     "Baby Sloth Branch",
-    "Winter Robin Holly"
+    "Winter Robin Holly",
+    "Gingerbread Latte Mug",
+    "Scarlet Poinsettia Pot",
+    "Burros Tail Succulent"
   ],
   "history": [
     {
@@ -1530,7 +1539,34 @@
       "fb_post_id": "122118109713508656",
       "scheduled_for": "12/1/2026, 10:30:00 PM",
       "comment_posted": true
+    },
+    {
+      "date": "2026-12-02T11:58:45.026Z",
+      "subject": "Gingerbread Latte Mug",
+      "filename": "gingerbread_latte_mug_2026-12-02.jpg",
+      "driveFileId": "1PB2YT56PMONqD73iHGM46l8dxvJhdBlN",
+      "fb_post_id": "1298820806658884_122118351549508656",
+      "scheduled_for": "LIVE (Morning)",
+      "comment_posted": true
+    },
+    {
+      "date": "2026-12-02T11:58:50.292Z",
+      "subject": "Scarlet Poinsettia Pot",
+      "filename": "scarlet_poinsettia_pot_2026-12-01.jpg",
+      "driveFileId": "1elPpzXk5f8_yqBz88Idsfy7trXTDp_M_",
+      "fb_post_id": "122118351783508656",
+      "scheduled_for": "12/2/2026, 5:30:00 PM",
+      "comment_posted": false
+    },
+    {
+      "date": "2026-12-02T11:58:55.248Z",
+      "subject": "Burros Tail Succulent",
+      "filename": "burros_tail_succulent_2026-12-01.jpg",
+      "driveFileId": "1GagfsdBQDyh0TJdL49kqmaJMOr7SzKES",
+      "fb_post_id": "122118351867508656",
+      "scheduled_for": "12/2/2026, 10:30:00 PM",
+      "comment_posted": false
     }
   ],
-  "lastPipelineDate": "2026-12-01"
+  "lastPipelineDate": "2026-12-02"
 }
