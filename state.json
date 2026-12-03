@@ -130,7 +130,10 @@
     "1vkO5tbz8k3Y3m8-p-yDz8iKpZOvTxxTG",
     "1PB2YT56PMONqD73iHGM46l8dxvJhdBlN",
     "1elPpzXk5f8_yqBz88Idsfy7trXTDp_M_",
-    "1GagfsdBQDyh0TJdL49kqmaJMOr7SzKES"
+    "1GagfsdBQDyh0TJdL49kqmaJMOr7SzKES",
+    "1xZ9_RWEZgxMAsBtmnyPB5wGcKpgQquIf",
+    "18EayQa4e8UFS9FxFbm0F50o-FLdz_pYp",
+    "1xWBTRrNCVz44DJAm3OE1fGITJqfVtCVz"
   ],
   "postedFilenames": [
     "sunflower_2026-10-13.jpg",
@@ -262,9 +265,12 @@
     "winter_robin_holly_2026-11-30.jpg",
     "gingerbread_latte_mug_2026-12-02.jpg",
     "scarlet_poinsettia_pot_2026-12-01.jpg",
-    "burros_tail_succulent_2026-12-01.jpg"
+    "burros_tail_succulent_2026-12-01.jpg",
+    "origami_paper_penguin_2026-12-03.jpg",
+    "onsen_ceramic_bowl_2026-12-03.jpg",
+    "turkey_tail_mushrooms_2026-12-01.jpg"
   ],
-  "lastUpdated": "2026-12-02T11:58:55.248Z",
+  "lastUpdated": "2026-12-03T15:05:56.160Z",
   "postedSubjects": [
     "Sunflower",
     "Kitten",
@@ -395,7 +401,10 @@
     "Winter Robin Holly",
     "Gingerbread Latte Mug",
     "Scarlet Poinsettia Pot",
-    "Burros Tail Succulent"
+    "Burros Tail Succulent",
+    "Origami Paper Penguin",
+    "Onsen Ceramic Bowl",
+    "Turkey Tail Mushrooms"
   ],
   "history": [
     {
@@ -1566,7 +1575,34 @@
       "fb_post_id": "122118351867508656",
       "scheduled_for": "12/2/2026, 10:30:00 PM",
       "comment_posted": false
+    },
+    {
+      "date": "2026-12-03T15:05:47.059Z",
+      "subject": "Origami Paper Penguin",
+      "filename": "origami_paper_penguin_2026-12-03.jpg",
+      "driveFileId": "1xZ9_RWEZgxMAsBtmnyPB5wGcKpgQquIf",
+      "fb_post_id": "1298820806658884_122118573309508656",
+      "scheduled_for": "LIVE (Morning)",
+      "comment_posted": true
+    },
+    {
+      "date": "2026-12-03T15:05:51.612Z",
+      "subject": "Onsen Ceramic Bowl",
+      "filename": "onsen_ceramic_bowl_2026-12-03.jpg",
+      "driveFileId": "18EayQa4e8UFS9FxFbm0F50o-FLdz_pYp",
+      "fb_post_id": "122118573399508656",
+      "scheduled_for": "12/3/2026, 5:30:00 PM",
+      "comment_posted": false
+    },
+    {
+      "date": "2026-12-03T15:05:56.160Z",
+      "subject": "Turkey Tail Mushrooms",
+      "filename": "turkey_tail_mushrooms_2026-12-01.jpg",
+      "driveFileId": "1xWBTRrNCVz44DJAm3OE1fGITJqfVtCVz",
+      "fb_post_id": "122118573447508656",
+      "scheduled_for": "12/3/2026, 10:30:00 PM",
+      "comment_posted": false
     }
   ],
-  "lastPipelineDate": "2026-12-02"
+  "lastPipelineDate": "2026-12-03"
 }

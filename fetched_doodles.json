@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-02T11:58:32.655Z",
+  "fetchedAt": "2026-12-03T15:05:38.484Z",
   "doodles": [
     {
-      "driveFileId": "1PB2YT56PMONqD73iHGM46l8dxvJhdBlN",
-      "filename": "gingerbread_latte_mug_2026-12-02.jpg",
-      "subject": "Gingerbread Latte Mug",
-      "rawImagePath": "incoming_doodles/gingerbread_latte_mug_2026-12-02.jpg",
-      "createdTime": "2026-12-02T01:10:38.621Z"
+      "driveFileId": "1xZ9_RWEZgxMAsBtmnyPB5wGcKpgQquIf",
+      "filename": "origami_paper_penguin_2026-12-03.jpg",
+      "subject": "Origami Paper Penguin",
+      "rawImagePath": "incoming_doodles/origami_paper_penguin_2026-12-03.jpg",
+      "createdTime": "2026-12-03T00:52:32.500Z"
     },
     {
-      "driveFileId": "1elPpzXk5f8_yqBz88Idsfy7trXTDp_M_",
-      "filename": "scarlet_poinsettia_pot_2026-12-01.jpg",
-      "subject": "Scarlet Poinsettia Pot",
-      "rawImagePath": "incoming_doodles/scarlet_poinsettia_pot_2026-12-01.jpg",
-      "createdTime": "2026-12-01T01:00:21.618Z"
+      "driveFileId": "18EayQa4e8UFS9FxFbm0F50o-FLdz_pYp",
+      "filename": "onsen_ceramic_bowl_2026-12-03.jpg",
+      "subject": "Onsen Ceramic Bowl",
+      "rawImagePath": "incoming_doodles/onsen_ceramic_bowl_2026-12-03.jpg",
+      "createdTime": "2026-12-03T00:52:32.823Z"
     },
     {
-      "driveFileId": "1GagfsdBQDyh0TJdL49kqmaJMOr7SzKES",
-      "filename": "burros_tail_succulent_2026-12-01.jpg",
-      "subject": "Burros Tail Succulent",
-      "rawImagePath": "incoming_doodles/burros_tail_succulent_2026-12-01.jpg",
-      "createdTime": "2026-12-01T01:00:21.869Z"
+      "driveFileId": "1xWBTRrNCVz44DJAm3OE1fGITJqfVtCVz",
+      "filename": "turkey_tail_mushrooms_2026-12-01.jpg",
+      "subject": "Turkey Tail Mushrooms",
+      "rawImagePath": "incoming_doodles/turkey_tail_mushrooms_2026-12-01.jpg",
+      "createdTime": "2026-12-01T01:00:22.399Z"
     }
   ]
 }
