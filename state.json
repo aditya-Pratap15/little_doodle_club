@@ -133,7 +133,10 @@
     "1GagfsdBQDyh0TJdL49kqmaJMOr7SzKES",
     "1xZ9_RWEZgxMAsBtmnyPB5wGcKpgQquIf",
     "18EayQa4e8UFS9FxFbm0F50o-FLdz_pYp",
-    "1xWBTRrNCVz44DJAm3OE1fGITJqfVtCVz"
+    "1xWBTRrNCVz44DJAm3OE1fGITJqfVtCVz",
+    "1peIWwrOBbByDEVkLhGCnp3AtTVyDT9Km",
+    "1RmgjCD4E0rpglxDhZ_ohSKVILgU6y73v",
+    "1ytT5UiWxU3kZn1DS4pKHBeS91ce8Z_u-"
   ],
   "postedFilenames": [
     "sunflower_2026-10-13.jpg",
@@ -268,9 +271,12 @@
     "burros_tail_succulent_2026-12-01.jpg",
     "origami_paper_penguin_2026-12-03.jpg",
     "onsen_ceramic_bowl_2026-12-03.jpg",
-    "turkey_tail_mushrooms_2026-12-01.jpg"
+    "turkey_tail_mushrooms_2026-12-01.jpg",
+    "snow_leopard_cub_2026-11-30.jpg",
+    "flapjack_octopus_2026-12-04.jpg",
+    "emperor_penguin_chick_2026-12-04.jpg"
   ],
-  "lastUpdated": "2026-12-03T15:05:56.160Z",
+  "lastUpdated": "2026-12-04T11:12:18.614Z",
   "postedSubjects": [
     "Sunflower",
     "Kitten",
@@ -404,7 +410,10 @@
     "Burros Tail Succulent",
     "Origami Paper Penguin",
     "Onsen Ceramic Bowl",
-    "Turkey Tail Mushrooms"
+    "Turkey Tail Mushrooms",
+    "Snow Leopard Cub",
+    "Flapjack Octopus",
+    "Emperor Penguin Chick"
   ],
   "history": [
     {
@@ -1602,7 +1611,34 @@
       "fb_post_id": "122118573447508656",
       "scheduled_for": "12/3/2026, 10:30:00 PM",
       "comment_posted": false
+    },
+    {
+      "date": "2026-12-04T11:12:09.330Z",
+      "subject": "Snow Leopard Cub",
+      "filename": "snow_leopard_cub_2026-11-30.jpg",
+      "driveFileId": "1peIWwrOBbByDEVkLhGCnp3AtTVyDT9Km",
+      "fb_post_id": "1298820806658884_122118737679508656",
+      "scheduled_for": "LIVE (Morning)",
+      "comment_posted": true
+    },
+    {
+      "date": "2026-12-04T11:12:13.860Z",
+      "subject": "Flapjack Octopus",
+      "filename": "flapjack_octopus_2026-12-04.jpg",
+      "driveFileId": "1RmgjCD4E0rpglxDhZ_ohSKVILgU6y73v",
+      "fb_post_id": "122118737853508656",
+      "scheduled_for": "12/4/2026, 5:30:00 PM",
+      "comment_posted": false
+    },
+    {
+      "date": "2026-12-04T11:12:18.614Z",
+      "subject": "Emperor Penguin Chick",
+      "filename": "emperor_penguin_chick_2026-12-04.jpg",
+      "driveFileId": "1ytT5UiWxU3kZn1DS4pKHBeS91ce8Z_u-",
+      "fb_post_id": "122118737907508656",
+      "scheduled_for": "12/4/2026, 10:30:00 PM",
+      "comment_posted": false
     }
   ],
-  "lastPipelineDate": "2026-12-03"
+  "lastPipelineDate": "2026-12-04"
 }
