@@ -136,7 +136,10 @@
     "1xWBTRrNCVz44DJAm3OE1fGITJqfVtCVz",
     "1peIWwrOBbByDEVkLhGCnp3AtTVyDT9Km",
     "1RmgjCD4E0rpglxDhZ_ohSKVILgU6y73v",
-    "1ytT5UiWxU3kZn1DS4pKHBeS91ce8Z_u-"
+    "1ytT5UiWxU3kZn1DS4pKHBeS91ce8Z_u-",
+    "1SlMATgxAQaS3QF3YTCACaohdjqshyhB8",
+    "1kPaN0wO6-uIDkp3RcCDv4iEgM_47RraS",
+    "17W6pIueZzfAgyOanIyECjS30mpfPAdKP"
   ],
   "postedFilenames": [
     "sunflower_2026-10-13.jpg",
@@ -274,9 +277,12 @@
     "turkey_tail_mushrooms_2026-12-01.jpg",
     "snow_leopard_cub_2026-11-30.jpg",
     "flapjack_octopus_2026-12-04.jpg",
-    "emperor_penguin_chick_2026-12-04.jpg"
+    "emperor_penguin_chick_2026-12-04.jpg",
+    "antique_hourglass_books_2026-12-05.jpg",
+    "regal_blue_tang_2026-12-04.jpg",
+    "winter_village_cloche_2026-12-03.jpg"
   ],
-  "lastUpdated": "2026-12-04T11:12:18.614Z",
+  "lastUpdated": "2026-12-05T20:32:42.300Z",
   "postedSubjects": [
     "Sunflower",
     "Kitten",
@@ -413,7 +419,10 @@
     "Turkey Tail Mushrooms",
     "Snow Leopard Cub",
     "Flapjack Octopus",
-    "Emperor Penguin Chick"
+    "Emperor Penguin Chick",
+    "Antique Hourglass Books",
+    "Regal Blue Tang",
+    "Winter Village Cloche"
   ],
   "history": [
     {
@@ -1638,7 +1647,34 @@
       "fb_post_id": "122118737907508656",
       "scheduled_for": "12/4/2026, 10:30:00 PM",
       "comment_posted": true
+    },
+    {
+      "date": "2026-12-05T20:32:32.459Z",
+      "subject": "Antique Hourglass Books",
+      "filename": "antique_hourglass_books_2026-12-05.jpg",
+      "driveFileId": "1SlMATgxAQaS3QF3YTCACaohdjqshyhB8",
+      "fb_post_id": "1298820806658884_122119030341508656",
+      "scheduled_for": "LIVE (Morning)",
+      "comment_posted": true
+    },
+    {
+      "date": "2026-12-05T20:32:37.319Z",
+      "subject": "Regal Blue Tang",
+      "filename": "regal_blue_tang_2026-12-04.jpg",
+      "driveFileId": "1kPaN0wO6-uIDkp3RcCDv4iEgM_47RraS",
+      "fb_post_id": "122119030443508656",
+      "scheduled_for": "12/5/2026, 10:32:24 PM",
+      "comment_posted": false
+    },
+    {
+      "date": "2026-12-05T20:32:42.300Z",
+      "subject": "Winter Village Cloche",
+      "filename": "winter_village_cloche_2026-12-03.jpg",
+      "driveFileId": "17W6pIueZzfAgyOanIyECjS30mpfPAdKP",
+      "fb_post_id": "122119030503508656",
+      "scheduled_for": "12/5/2026, 10:30:00 PM",
+      "comment_posted": false
     }
   ],
-  "lastPipelineDate": "2026-12-04"
+  "lastPipelineDate": "2026-12-05"
 }
