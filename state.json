@@ -139,7 +139,10 @@
     "1ytT5UiWxU3kZn1DS4pKHBeS91ce8Z_u-",
     "1SlMATgxAQaS3QF3YTCACaohdjqshyhB8",
     "1kPaN0wO6-uIDkp3RcCDv4iEgM_47RraS",
-    "17W6pIueZzfAgyOanIyECjS30mpfPAdKP"
+    "17W6pIueZzfAgyOanIyECjS30mpfPAdKP",
+    "1fGzO6CWsMhgUlRjlrZdPMv2UVYqrd99U",
+    "1L6Dgwocmu1GRQRygQwEsWiRv-bmDtx6M",
+    "1YRdfoCInTRkq-1lVR32a0pRvMsJX0YX-"
   ],
   "postedFilenames": [
     "sunflower_2026-10-13.jpg",
@@ -280,9 +283,12 @@
     "emperor_penguin_chick_2026-12-04.jpg",
     "antique_hourglass_books_2026-12-05.jpg",
     "regal_blue_tang_2026-12-04.jpg",
-    "winter_village_cloche_2026-12-03.jpg"
+    "winter_village_cloche_2026-12-03.jpg",
+    "chibi_baby_yeti_2026-12-06.jpg",
+    "chocolate_yule_log_2026-12-02.jpg",
+    "chibi_winter_cerberus_pup_2026-12-06.jpg"
   ],
-  "lastUpdated": "2026-12-05T20:32:42.300Z",
+  "lastUpdated": "2026-12-06T20:35:01.212Z",
   "postedSubjects": [
     "Sunflower",
     "Kitten",
@@ -422,7 +428,10 @@
     "Emperor Penguin Chick",
     "Antique Hourglass Books",
     "Regal Blue Tang",
-    "Winter Village Cloche"
+    "Winter Village Cloche",
+    "Chibi Baby Yeti",
+    "Chocolate Yule Log",
+    "Chibi Winter Cerberus Pup"
   ],
   "history": [
     {
@@ -1674,7 +1683,34 @@
       "fb_post_id": "122119030503508656",
       "scheduled_for": "12/5/2026, 10:30:00 PM",
       "comment_posted": true
+    },
+    {
+      "date": "2026-12-06T20:34:51.486Z",
+      "subject": "Chibi Baby Yeti",
+      "filename": "chibi_baby_yeti_2026-12-06.jpg",
+      "driveFileId": "1fGzO6CWsMhgUlRjlrZdPMv2UVYqrd99U",
+      "fb_post_id": "1298820806658884_122119229199508656",
+      "scheduled_for": "LIVE (Morning)",
+      "comment_posted": true
+    },
+    {
+      "date": "2026-12-06T20:34:56.247Z",
+      "subject": "Chocolate Yule Log",
+      "filename": "chocolate_yule_log_2026-12-02.jpg",
+      "driveFileId": "1L6Dgwocmu1GRQRygQwEsWiRv-bmDtx6M",
+      "fb_post_id": "122119229349508656",
+      "scheduled_for": "12/6/2026, 10:34:42 PM",
+      "comment_posted": false
+    },
+    {
+      "date": "2026-12-06T20:35:01.212Z",
+      "subject": "Chibi Winter Cerberus Pup",
+      "filename": "chibi_winter_cerberus_pup_2026-12-06.jpg",
+      "driveFileId": "1YRdfoCInTRkq-1lVR32a0pRvMsJX0YX-",
+      "fb_post_id": "122119229445508656",
+      "scheduled_for": "12/6/2026, 10:30:00 PM",
+      "comment_posted": false
     }
   ],
-  "lastPipelineDate": "2026-12-05"
+  "lastPipelineDate": "2026-12-06"
 }
