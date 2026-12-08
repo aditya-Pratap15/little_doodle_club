@@ -142,7 +142,10 @@
     "17W6pIueZzfAgyOanIyECjS30mpfPAdKP",
     "1fGzO6CWsMhgUlRjlrZdPMv2UVYqrd99U",
     "1L6Dgwocmu1GRQRygQwEsWiRv-bmDtx6M",
-    "1YRdfoCInTRkq-1lVR32a0pRvMsJX0YX-"
+    "1YRdfoCInTRkq-1lVR32a0pRvMsJX0YX-",
+    "1L2c-jusYIm2L-PYneHbvrmkDEAwrftaI",
+    "1_-xA4tZhprga62V-qPzBPAQQ0NllMFGC",
+    "159pNYUh4KyebKMctzJ5_7eoy-NRpcC1a"
   ],
   "postedFilenames": [
     "sunflower_2026-10-13.jpg",
@@ -286,9 +289,12 @@
     "winter_village_cloche_2026-12-03.jpg",
     "chibi_baby_yeti_2026-12-06.jpg",
     "chocolate_yule_log_2026-12-02.jpg",
-    "chibi_winter_cerberus_pup_2026-12-06.jpg"
+    "chibi_winter_cerberus_pup_2026-12-06.jpg",
+    "string_of_dolphins_2026-12-08.jpg",
+    "winter_ermine_log_2026-12-07.jpg",
+    "lions_mane_mushroom_2026-12-08.jpg"
   ],
-  "lastUpdated": "2026-12-06T20:35:01.212Z",
+  "lastUpdated": "2026-12-08T23:35:39.658Z",
   "postedSubjects": [
     "Sunflower",
     "Kitten",
@@ -431,7 +437,10 @@
     "Winter Village Cloche",
     "Chibi Baby Yeti",
     "Chocolate Yule Log",
-    "Chibi Winter Cerberus Pup"
+    "Chibi Winter Cerberus Pup",
+    "String Of Dolphins",
+    "Winter Ermine Log",
+    "Lions Mane Mushroom"
   ],
   "history": [
     {
@@ -1710,7 +1719,34 @@
       "fb_post_id": "122119229445508656",
       "scheduled_for": "12/6/2026, 10:30:00 PM",
       "comment_posted": true
+    },
+    {
+      "date": "2026-12-08T23:35:31.117Z",
+      "subject": "String Of Dolphins",
+      "filename": "string_of_dolphins_2026-12-08.jpg",
+      "driveFileId": "1L2c-jusYIm2L-PYneHbvrmkDEAwrftaI",
+      "fb_post_id": "1298820806658884_122119975653508656",
+      "scheduled_for": "LIVE (Morning)",
+      "comment_posted": true
+    },
+    {
+      "date": "2026-12-08T23:35:35.306Z",
+      "subject": "Winter Ermine Log",
+      "filename": "winter_ermine_log_2026-12-07.jpg",
+      "driveFileId": "1_-xA4tZhprga62V-qPzBPAQQ0NllMFGC",
+      "fb_post_id": "122119975761508656",
+      "scheduled_for": "12/9/2026, 1:35:24 AM",
+      "comment_posted": false
+    },
+    {
+      "date": "2026-12-08T23:35:39.658Z",
+      "subject": "Lions Mane Mushroom",
+      "filename": "lions_mane_mushroom_2026-12-08.jpg",
+      "driveFileId": "159pNYUh4KyebKMctzJ5_7eoy-NRpcC1a",
+      "fb_post_id": "122119975839508656",
+      "scheduled_for": "12/9/2026, 4:35:24 AM",
+      "comment_posted": false
     }
   ],
-  "lastPipelineDate": "2026-12-06"
+  "lastPipelineDate": "2026-12-08"
 }
