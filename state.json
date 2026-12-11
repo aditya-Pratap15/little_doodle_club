@@ -145,7 +145,10 @@
     "1YRdfoCInTRkq-1lVR32a0pRvMsJX0YX-",
     "1L2c-jusYIm2L-PYneHbvrmkDEAwrftaI",
     "1_-xA4tZhprga62V-qPzBPAQQ0NllMFGC",
-    "159pNYUh4KyebKMctzJ5_7eoy-NRpcC1a"
+    "159pNYUh4KyebKMctzJ5_7eoy-NRpcC1a",
+    "14ctEB0a3U1U1mCLgeCtESipCP5ilA-7N",
+    "1pzj1fq5YCjhBNIcxn36JVKbqaKnDaBaH",
+    "1smW0bpArgcBTKaW01ZThvlLrQS-pLfjy"
   ],
   "postedFilenames": [
     "sunflower_2026-10-13.jpg",
@@ -292,9 +295,12 @@
     "chibi_winter_cerberus_pup_2026-12-06.jpg",
     "string_of_dolphins_2026-12-08.jpg",
     "winter_ermine_log_2026-12-07.jpg",
-    "lions_mane_mushroom_2026-12-08.jpg"
+    "lions_mane_mushroom_2026-12-08.jpg",
+    "cranberry_bundt_cake_2026-12-09.jpg",
+    "strawberry_shortcake_cafe_2026-12-09.jpg",
+    "origami_winter_fox_2026-12-10.jpg"
   ],
-  "lastUpdated": "2026-12-08T23:35:39.658Z",
+  "lastUpdated": "2026-12-11T11:43:50.938Z",
   "postedSubjects": [
     "Sunflower",
     "Kitten",
@@ -440,7 +446,10 @@
     "Chibi Winter Cerberus Pup",
     "String Of Dolphins",
     "Winter Ermine Log",
-    "Lions Mane Mushroom"
+    "Lions Mane Mushroom",
+    "Cranberry Bundt Cake",
+    "Strawberry Shortcake Cafe",
+    "Origami Winter Fox"
   ],
   "history": [
     {
@@ -1746,7 +1755,34 @@
       "fb_post_id": "122119975839508656",
       "scheduled_for": "12/9/2026, 4:35:24 AM",
       "comment_posted": true
+    },
+    {
+      "date": "2026-12-11T11:43:40.672Z",
+      "subject": "Cranberry Bundt Cake",
+      "filename": "cranberry_bundt_cake_2026-12-09.jpg",
+      "driveFileId": "14ctEB0a3U1U1mCLgeCtESipCP5ilA-7N",
+      "fb_post_id": "1298820806658884_122120619123508656",
+      "scheduled_for": "LIVE (Morning)",
+      "comment_posted": true
+    },
+    {
+      "date": "2026-12-11T11:43:45.713Z",
+      "subject": "Strawberry Shortcake Cafe",
+      "filename": "strawberry_shortcake_cafe_2026-12-09.jpg",
+      "driveFileId": "1pzj1fq5YCjhBNIcxn36JVKbqaKnDaBaH",
+      "fb_post_id": "122120619291508656",
+      "scheduled_for": "12/11/2026, 5:30:00 PM",
+      "comment_posted": false
+    },
+    {
+      "date": "2026-12-11T11:43:50.938Z",
+      "subject": "Origami Winter Fox",
+      "filename": "origami_winter_fox_2026-12-10.jpg",
+      "driveFileId": "1smW0bpArgcBTKaW01ZThvlLrQS-pLfjy",
+      "fb_post_id": "122120619351508656",
+      "scheduled_for": "12/11/2026, 10:30:00 PM",
+      "comment_posted": false
     }
   ],
-  "lastPipelineDate": "2026-12-08"
+  "lastPipelineDate": "2026-12-11"
 }
