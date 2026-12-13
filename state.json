@@ -1808,7 +1808,7 @@
       "driveFileId": "1fN-EWpyUZGzkokzQyWBUcDrHjIBmSpmd",
       "fb_post_id": "122120894229508656",
       "scheduled_for": "12/12/2026, 5:30:00 PM",
-      "comment_posted": false
+      "comment_posted": true
     },
     {
       "date": "2026-12-12T11:57:10.892Z",
@@ -1817,7 +1817,7 @@
       "driveFileId": "1v9zxmKV45WXaCnHwbOxLTJPtUu-AIuEu",
       "fb_post_id": "122120894319508656",
       "scheduled_for": "12/12/2026, 10:30:00 PM",
-      "comment_posted": false
+      "comment_posted": true
     }
   ],
   "lastPipelineDate": "2026-12-12"
