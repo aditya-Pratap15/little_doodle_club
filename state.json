@@ -151,7 +151,10 @@
     "1smW0bpArgcBTKaW01ZThvlLrQS-pLfjy",
     "1pvIINVkuU1q_ABAQtfDIOLauo0N3It2f",
     "1fN-EWpyUZGzkokzQyWBUcDrHjIBmSpmd",
-    "1v9zxmKV45WXaCnHwbOxLTJPtUu-AIuEu"
+    "1v9zxmKV45WXaCnHwbOxLTJPtUu-AIuEu",
+    "1ZD2a75KFt-Aw9WoFcGkR0JJe2D6jwZxo",
+    "1bZXM52qSQBxdk5k9EyHg2qScJWy67g1_",
+    "1o9DjtF6ms8yuwMLmAEFpS2WCJuB5nWOU"
   ],
   "postedFilenames": [
     "sunflower_2026-10-13.jpg",
@@ -304,9 +307,12 @@
     "origami_winter_fox_2026-12-10.jpg",
     "vintage_enamel_kettle_2026-12-12.jpg",
     "red_amaryllis_vase_2026-12-08.jpg",
-    "leafy_seadragon_coral_2026-12-11.jpg"
+    "leafy_seadragon_coral_2026-12-11.jpg",
+    "snow_kitsune_bell_2026-12-13.jpg",
+    "retro_winter_pickup_2026-12-12.jpg",
+    "arctic_ermine_cranberries_2026-12-14.jpg"
   ],
-  "lastUpdated": "2026-12-12T11:57:10.892Z",
+  "lastUpdated": "2026-12-15T13:26:33.148Z",
   "postedSubjects": [
     "Sunflower",
     "Kitten",
@@ -458,7 +464,10 @@
     "Origami Winter Fox",
     "Vintage Enamel Kettle",
     "Red Amaryllis Vase",
-    "Leafy Seadragon Coral"
+    "Leafy Seadragon Coral",
+    "Snow Kitsune Bell",
+    "Retro Winter Pickup",
+    "Arctic Ermine Cranberries"
   ],
   "history": [
     {
@@ -1818,7 +1827,34 @@
       "fb_post_id": "122120894319508656",
       "scheduled_for": "12/12/2026, 10:30:00 PM",
       "comment_posted": true
+    },
+    {
+      "date": "2026-12-15T13:26:23.429Z",
+      "subject": "Snow Kitsune Bell",
+      "filename": "snow_kitsune_bell_2026-12-13.jpg",
+      "driveFileId": "1ZD2a75KFt-Aw9WoFcGkR0JJe2D6jwZxo",
+      "fb_post_id": "1298820806658884_122121452247508656",
+      "scheduled_for": "LIVE (Morning)",
+      "comment_posted": true
+    },
+    {
+      "date": "2026-12-15T13:26:28.373Z",
+      "subject": "Retro Winter Pickup",
+      "filename": "retro_winter_pickup_2026-12-12.jpg",
+      "driveFileId": "1bZXM52qSQBxdk5k9EyHg2qScJWy67g1_",
+      "fb_post_id": "122121452367508656",
+      "scheduled_for": "12/15/2026, 5:30:00 PM",
+      "comment_posted": false
+    },
+    {
+      "date": "2026-12-15T13:26:33.148Z",
+      "subject": "Arctic Ermine Cranberries",
+      "filename": "arctic_ermine_cranberries_2026-12-14.jpg",
+      "driveFileId": "1o9DjtF6ms8yuwMLmAEFpS2WCJuB5nWOU",
+      "fb_post_id": "122121452427508656",
+      "scheduled_for": "12/15/2026, 10:30:00 PM",
+      "comment_posted": false
     }
   ],
-  "lastPipelineDate": "2026-12-12"
+  "lastPipelineDate": "2026-12-15"
 }
