@@ -154,7 +154,10 @@
     "1v9zxmKV45WXaCnHwbOxLTJPtUu-AIuEu",
     "1ZD2a75KFt-Aw9WoFcGkR0JJe2D6jwZxo",
     "1bZXM52qSQBxdk5k9EyHg2qScJWy67g1_",
-    "1o9DjtF6ms8yuwMLmAEFpS2WCJuB5nWOU"
+    "1o9DjtF6ms8yuwMLmAEFpS2WCJuB5nWOU",
+    "1ycxdZ3gOXaxAyhW7R5JHEnmhskXsgN4c",
+    "1O3ijFfV3vo-mjDOSIE9Vd00SZ70uGVVG",
+    "1ErMKj-zEGDVSh8vo0BR2QHGQ06YoA7O0"
   ],
   "postedFilenames": [
     "sunflower_2026-10-13.jpg",
@@ -310,9 +313,12 @@
     "leafy_seadragon_coral_2026-12-11.jpg",
     "snow_kitsune_bell_2026-12-13.jpg",
     "retro_winter_pickup_2026-12-12.jpg",
-    "arctic_ermine_cranberries_2026-12-14.jpg"
+    "arctic_ermine_cranberries_2026-12-14.jpg",
+    "frost_dragon_lantern_2026-12-13.jpg",
+    "winter_hellebore_snow_2026-12-15.jpg",
+    "poinsettia_terracotta_pot_2026-12-15.jpg"
   ],
-  "lastUpdated": "2026-12-15T13:26:33.148Z",
+  "lastUpdated": "2026-12-16T21:07:04.952Z",
   "postedSubjects": [
     "Sunflower",
     "Kitten",
@@ -467,7 +473,10 @@
     "Leafy Seadragon Coral",
     "Snow Kitsune Bell",
     "Retro Winter Pickup",
-    "Arctic Ermine Cranberries"
+    "Arctic Ermine Cranberries",
+    "Frost Dragon Lantern",
+    "Winter Hellebore Snow",
+    "Poinsettia Terracotta Pot"
   ],
   "history": [
     {
@@ -1854,7 +1863,34 @@
       "fb_post_id": "122121452427508656",
       "scheduled_for": "12/15/2026, 10:30:00 PM",
       "comment_posted": true
+    },
+    {
+      "date": "2026-12-16T21:06:56.411Z",
+      "subject": "Frost Dragon Lantern",
+      "filename": "frost_dragon_lantern_2026-12-13.jpg",
+      "driveFileId": "1ycxdZ3gOXaxAyhW7R5JHEnmhskXsgN4c",
+      "fb_post_id": "1298820806658884_122121728133508656",
+      "scheduled_for": "LIVE (Morning)",
+      "comment_posted": true
+    },
+    {
+      "date": "2026-12-16T21:07:00.798Z",
+      "subject": "Winter Hellebore Snow",
+      "filename": "winter_hellebore_snow_2026-12-15.jpg",
+      "driveFileId": "1O3ijFfV3vo-mjDOSIE9Vd00SZ70uGVVG",
+      "fb_post_id": "122121728217508656",
+      "scheduled_for": "12/16/2026, 11:06:49 PM",
+      "comment_posted": false
+    },
+    {
+      "date": "2026-12-16T21:07:04.952Z",
+      "subject": "Poinsettia Terracotta Pot",
+      "filename": "poinsettia_terracotta_pot_2026-12-15.jpg",
+      "driveFileId": "1ErMKj-zEGDVSh8vo0BR2QHGQ06YoA7O0",
+      "fb_post_id": "122121728271508656",
+      "scheduled_for": "12/16/2026, 10:30:00 PM",
+      "comment_posted": false
     }
   ],
-  "lastPipelineDate": "2026-12-15"
+  "lastPipelineDate": "2026-12-16"
 }
