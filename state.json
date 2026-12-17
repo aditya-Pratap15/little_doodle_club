@@ -157,7 +157,10 @@
     "1o9DjtF6ms8yuwMLmAEFpS2WCJuB5nWOU",
     "1ycxdZ3gOXaxAyhW7R5JHEnmhskXsgN4c",
     "1O3ijFfV3vo-mjDOSIE9Vd00SZ70uGVVG",
-    "1ErMKj-zEGDVSh8vo0BR2QHGQ06YoA7O0"
+    "1ErMKj-zEGDVSh8vo0BR2QHGQ06YoA7O0",
+    "1W6ES9IOBE2I6IBNBZdTawMmKxJ9tvmL5",
+    "1IZU-RSKC4qYiSNg2xumY9PXIqFGDP6Yo",
+    "1lcamvnBuA0Fe4VE5EXYz0w0TA61jsDT0"
   ],
   "postedFilenames": [
     "sunflower_2026-10-13.jpg",
@@ -316,9 +319,12 @@
     "arctic_ermine_cranberries_2026-12-14.jpg",
     "frost_dragon_lantern_2026-12-13.jpg",
     "winter_hellebore_snow_2026-12-15.jpg",
-    "poinsettia_terracotta_pot_2026-12-15.jpg"
+    "poinsettia_terracotta_pot_2026-12-15.jpg",
+    "peppermint_affogato_coupe_2026-12-16.jpg",
+    "echeveria_juniper_planter_2026-12-15.jpg",
+    "panettone_slice_plate_2026-12-16.jpg"
   ],
-  "lastUpdated": "2026-12-16T21:07:04.952Z",
+  "lastUpdated": "2026-12-17T17:56:45.035Z",
   "postedSubjects": [
     "Sunflower",
     "Kitten",
@@ -476,7 +482,10 @@
     "Arctic Ermine Cranberries",
     "Frost Dragon Lantern",
     "Winter Hellebore Snow",
-    "Poinsettia Terracotta Pot"
+    "Poinsettia Terracotta Pot",
+    "Peppermint Affogato Coupe",
+    "Echeveria Juniper Planter",
+    "Panettone Slice Plate"
   ],
   "history": [
     {
@@ -1890,7 +1899,34 @@
       "fb_post_id": "122121728271508656",
       "scheduled_for": "12/16/2026, 10:30:00 PM",
       "comment_posted": true
+    },
+    {
+      "date": "2026-12-17T17:56:34.336Z",
+      "subject": "Peppermint Affogato Coupe",
+      "filename": "peppermint_affogato_coupe_2026-12-16.jpg",
+      "driveFileId": "1W6ES9IOBE2I6IBNBZdTawMmKxJ9tvmL5",
+      "fb_post_id": "1298820806658884_122121886671508656",
+      "scheduled_for": "LIVE (Morning)",
+      "comment_posted": true
+    },
+    {
+      "date": "2026-12-17T17:56:38.841Z",
+      "subject": "Echeveria Juniper Planter",
+      "filename": "echeveria_juniper_planter_2026-12-15.jpg",
+      "driveFileId": "1IZU-RSKC4qYiSNg2xumY9PXIqFGDP6Yo",
+      "fb_post_id": "122121886767508656",
+      "scheduled_for": "12/17/2026, 7:56:25 PM",
+      "comment_posted": false
+    },
+    {
+      "date": "2026-12-17T17:56:45.035Z",
+      "subject": "Panettone Slice Plate",
+      "filename": "panettone_slice_plate_2026-12-16.jpg",
+      "driveFileId": "1lcamvnBuA0Fe4VE5EXYz0w0TA61jsDT0",
+      "fb_post_id": "122121886827508656",
+      "scheduled_for": "12/17/2026, 10:30:00 PM",
+      "comment_posted": false
     }
   ],
-  "lastPipelineDate": "2026-12-16"
+  "lastPipelineDate": "2026-12-17"
 }
