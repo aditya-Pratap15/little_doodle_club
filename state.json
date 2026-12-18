@@ -160,7 +160,10 @@
     "1ErMKj-zEGDVSh8vo0BR2QHGQ06YoA7O0",
     "1W6ES9IOBE2I6IBNBZdTawMmKxJ9tvmL5",
     "1IZU-RSKC4qYiSNg2xumY9PXIqFGDP6Yo",
-    "1lcamvnBuA0Fe4VE5EXYz0w0TA61jsDT0"
+    "1lcamvnBuA0Fe4VE5EXYz0w0TA61jsDT0",
+    "1NLiD48sj9yHfqtHZ9LkO57aBq5RN-m9y",
+    "1XIsEtgo7UxUnfFUtKVfrGHY8oJjkZnSV",
+    "1ifkB1cqNC1KImWRe6dJFPzsvxjyQvWkT"
   ],
   "postedFilenames": [
     "sunflower_2026-10-13.jpg",
@@ -322,9 +325,12 @@
     "poinsettia_terracotta_pot_2026-12-15.jpg",
     "peppermint_affogato_coupe_2026-12-16.jpg",
     "echeveria_juniper_planter_2026-12-15.jpg",
-    "panettone_slice_plate_2026-12-16.jpg"
+    "panettone_slice_plate_2026-12-16.jpg",
+    "winter_hourglass_valley_2026-12-17.jpg",
+    "red_crowned_crane_2026-12-14.jpg",
+    "narwhal_iceberg_2026-12-18.jpg"
   ],
-  "lastUpdated": "2026-12-17T17:56:45.035Z",
+  "lastUpdated": "2026-12-18T17:44:08.399Z",
   "postedSubjects": [
     "Sunflower",
     "Kitten",
@@ -485,7 +491,10 @@
     "Poinsettia Terracotta Pot",
     "Peppermint Affogato Coupe",
     "Echeveria Juniper Planter",
-    "Panettone Slice Plate"
+    "Panettone Slice Plate",
+    "Winter Hourglass Valley",
+    "Red Crowned Crane",
+    "Narwhal Iceberg"
   ],
   "history": [
     {
@@ -1926,7 +1935,34 @@
       "fb_post_id": "122121886827508656",
       "scheduled_for": "12/17/2026, 10:30:00 PM",
       "comment_posted": true
+    },
+    {
+      "date": "2026-12-18T17:43:59.417Z",
+      "subject": "Winter Hourglass Valley",
+      "filename": "winter_hourglass_valley_2026-12-17.jpg",
+      "driveFileId": "1NLiD48sj9yHfqtHZ9LkO57aBq5RN-m9y",
+      "fb_post_id": "1298820806658884_122122080795508656",
+      "scheduled_for": "LIVE (Morning)",
+      "comment_posted": true
+    },
+    {
+      "date": "2026-12-18T17:44:04.092Z",
+      "subject": "Red Crowned Crane",
+      "filename": "red_crowned_crane_2026-12-14.jpg",
+      "driveFileId": "1XIsEtgo7UxUnfFUtKVfrGHY8oJjkZnSV",
+      "fb_post_id": "122122080885508656",
+      "scheduled_for": "12/18/2026, 7:43:51 PM",
+      "comment_posted": false
+    },
+    {
+      "date": "2026-12-18T17:44:08.399Z",
+      "subject": "Narwhal Iceberg",
+      "filename": "narwhal_iceberg_2026-12-18.jpg",
+      "driveFileId": "1ifkB1cqNC1KImWRe6dJFPzsvxjyQvWkT",
+      "fb_post_id": "122122080939508656",
+      "scheduled_for": "12/18/2026, 10:30:00 PM",
+      "comment_posted": false
     }
   ],
-  "lastPipelineDate": "2026-12-17"
+  "lastPipelineDate": "2026-12-18"
 }
