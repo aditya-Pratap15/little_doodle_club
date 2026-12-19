@@ -163,7 +163,10 @@
     "1lcamvnBuA0Fe4VE5EXYz0w0TA61jsDT0",
     "1NLiD48sj9yHfqtHZ9LkO57aBq5RN-m9y",
     "1XIsEtgo7UxUnfFUtKVfrGHY8oJjkZnSV",
-    "1ifkB1cqNC1KImWRe6dJFPzsvxjyQvWkT"
+    "1ifkB1cqNC1KImWRe6dJFPzsvxjyQvWkT",
+    "1VBuh_5xu3GpD3WL7NK8L13MyfiMe_COX",
+    "1Q6E-E-a-87L-Jxdas-tza_ZPExjzPlhK",
+    "1NhpVaIfhp7nz8JCBYCRmuiOAzd5XXVt3"
   ],
   "postedFilenames": [
     "sunflower_2026-10-13.jpg",
@@ -328,9 +331,12 @@
     "panettone_slice_plate_2026-12-16.jpg",
     "winter_hourglass_valley_2026-12-17.jpg",
     "red_crowned_crane_2026-12-14.jpg",
-    "narwhal_iceberg_2026-12-18.jpg"
+    "narwhal_iceberg_2026-12-18.jpg",
+    "retro_winter_camper_2026-12-19.jpg",
+    "evergreen_hot_air_balloon_2026-12-19.jpg",
+    "origami_penguin_fish_2026-12-17.jpg"
   ],
-  "lastUpdated": "2026-12-18T17:44:08.399Z",
+  "lastUpdated": "2026-12-19T17:08:49.671Z",
   "postedSubjects": [
     "Sunflower",
     "Kitten",
@@ -494,7 +500,10 @@
     "Panettone Slice Plate",
     "Winter Hourglass Valley",
     "Red Crowned Crane",
-    "Narwhal Iceberg"
+    "Narwhal Iceberg",
+    "Retro Winter Camper",
+    "Evergreen Hot Air Balloon",
+    "Origami Penguin Fish"
   ],
   "history": [
     {
@@ -1962,7 +1971,34 @@
       "fb_post_id": "122122080939508656",
       "scheduled_for": "12/18/2026, 10:30:00 PM",
       "comment_posted": true
+    },
+    {
+      "date": "2026-12-19T17:08:40.468Z",
+      "subject": "Retro Winter Camper",
+      "filename": "retro_winter_camper_2026-12-19.jpg",
+      "driveFileId": "1VBuh_5xu3GpD3WL7NK8L13MyfiMe_COX",
+      "fb_post_id": "1298820806658884_122122287747508656",
+      "scheduled_for": "LIVE (Morning)",
+      "comment_posted": true
+    },
+    {
+      "date": "2026-12-19T17:08:44.852Z",
+      "subject": "Evergreen Hot Air Balloon",
+      "filename": "evergreen_hot_air_balloon_2026-12-19.jpg",
+      "driveFileId": "1Q6E-E-a-87L-Jxdas-tza_ZPExjzPlhK",
+      "fb_post_id": "122122287843508656",
+      "scheduled_for": "12/19/2026, 5:30:00 PM",
+      "comment_posted": false
+    },
+    {
+      "date": "2026-12-19T17:08:49.671Z",
+      "subject": "Origami Penguin Fish",
+      "filename": "origami_penguin_fish_2026-12-17.jpg",
+      "driveFileId": "1NhpVaIfhp7nz8JCBYCRmuiOAzd5XXVt3",
+      "fb_post_id": "122122287939508656",
+      "scheduled_for": "12/19/2026, 10:30:00 PM",
+      "comment_posted": false
     }
   ],
-  "lastPipelineDate": "2026-12-18"
+  "lastPipelineDate": "2026-12-19"
 }
