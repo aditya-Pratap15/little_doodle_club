@@ -169,7 +169,10 @@
     "1NhpVaIfhp7nz8JCBYCRmuiOAzd5XXVt3",
     "1XjZb9sv8kxb0j2ISEGxLmUAlUBMjLFkK",
     "1VzLDuUv6VXP0WNb_AlZo3zDBSG1C6P_9",
-    "1NsVR8JXisAdO3BaR3izNYThrIJ5jXys3"
+    "1NsVR8JXisAdO3BaR3izNYThrIJ5jXys3",
+    "1W8WEerCO_BB5E0GdV-_v_N1DAVcPNpsW",
+    "1-2rC2zRiq_Dn03WnY93Y3yFKvJLOcAIf",
+    "1OgYDzT8O8HMknmgHD1ogljPdwaHniVvt"
   ],
   "postedFilenames": [
     "sunflower_2026-10-13.jpg",
@@ -340,9 +343,12 @@
     "origami_penguin_fish_2026-12-17.jpg",
     "vintage_camera_scarf_2026-12-19.jpg",
     "baby_pegasus_wreath_2026-12-20.jpg",
-    "phoenix_chick_ember_2026-12-20.jpg"
+    "phoenix_chick_ember_2026-12-20.jpg",
+    "capybara_yuzu_bath_2026-12-21.jpg",
+    "atlantic_puffin_fish_2026-12-18.jpg",
+    "red_panda_persimmon_2026-12-21.jpg"
   ],
-  "lastUpdated": "2026-12-20T17:22:00.465Z",
+  "lastUpdated": "2026-12-21T21:05:51.082Z",
   "postedSubjects": [
     "Sunflower",
     "Kitten",
@@ -512,7 +518,10 @@
     "Origami Penguin Fish",
     "Vintage Camera Scarf",
     "Baby Pegasus Wreath",
-    "Phoenix Chick Ember"
+    "Phoenix Chick Ember",
+    "Capybara Yuzu Bath",
+    "Atlantic Puffin Fish",
+    "Red Panda Persimmon"
   ],
   "history": [
     {
@@ -2034,7 +2043,34 @@
       "fb_post_id": "122122475031508656",
       "scheduled_for": "12/20/2026, 10:30:00 PM",
       "comment_posted": true
+    },
+    {
+      "date": "2026-12-21T21:05:41.045Z",
+      "subject": "Capybara Yuzu Bath",
+      "filename": "capybara_yuzu_bath_2026-12-21.jpg",
+      "driveFileId": "1W8WEerCO_BB5E0GdV-_v_N1DAVcPNpsW",
+      "fb_post_id": "1298820806658884_122122705479508656",
+      "scheduled_for": "LIVE (Morning)",
+      "comment_posted": true
+    },
+    {
+      "date": "2026-12-21T21:05:45.945Z",
+      "subject": "Atlantic Puffin Fish",
+      "filename": "atlantic_puffin_fish_2026-12-18.jpg",
+      "driveFileId": "1-2rC2zRiq_Dn03WnY93Y3yFKvJLOcAIf",
+      "fb_post_id": "122122705575508656",
+      "scheduled_for": "12/21/2026, 11:05:30 PM",
+      "comment_posted": false
+    },
+    {
+      "date": "2026-12-21T21:05:51.082Z",
+      "subject": "Red Panda Persimmon",
+      "filename": "red_panda_persimmon_2026-12-21.jpg",
+      "driveFileId": "1OgYDzT8O8HMknmgHD1ogljPdwaHniVvt",
+      "fb_post_id": "122122705647508656",
+      "scheduled_for": "12/21/2026, 10:30:00 PM",
+      "comment_posted": false
     }
   ],
-  "lastPipelineDate": "2026-12-20"
+  "lastPipelineDate": "2026-12-21"
 }
