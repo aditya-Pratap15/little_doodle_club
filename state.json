@@ -172,7 +172,10 @@
     "1NsVR8JXisAdO3BaR3izNYThrIJ5jXys3",
     "1W8WEerCO_BB5E0GdV-_v_N1DAVcPNpsW",
     "1-2rC2zRiq_Dn03WnY93Y3yFKvJLOcAIf",
-    "1OgYDzT8O8HMknmgHD1ogljPdwaHniVvt"
+    "1OgYDzT8O8HMknmgHD1ogljPdwaHniVvt",
+    "1zgEgl4ua8Suopa1jvcQmhimumQnhTCC6",
+    "1oYm-_43x0UJo5Vb6B_Kna0nrdIYywlS1",
+    "1_daMioLXytkg5C_bQynX1bjsaV7AKxJL"
   ],
   "postedFilenames": [
     "sunflower_2026-10-13.jpg",
@@ -346,9 +349,12 @@
     "phoenix_chick_ember_2026-12-20.jpg",
     "capybara_yuzu_bath_2026-12-21.jpg",
     "atlantic_puffin_fish_2026-12-18.jpg",
-    "red_panda_persimmon_2026-12-21.jpg"
+    "red_panda_persimmon_2026-12-21.jpg",
+    "amanita_mushroom_moss_2026-12-22.jpg",
+    "snowdrop_bulbs_glass_2026-12-22.jpg",
+    "chibi_frost_kirin_2026-12-20.jpg"
   ],
-  "lastUpdated": "2026-12-21T21:05:51.082Z",
+  "lastUpdated": "2026-12-22T19:22:36.415Z",
   "postedSubjects": [
     "Sunflower",
     "Kitten",
@@ -521,7 +527,10 @@
     "Phoenix Chick Ember",
     "Capybara Yuzu Bath",
     "Atlantic Puffin Fish",
-    "Red Panda Persimmon"
+    "Red Panda Persimmon",
+    "Amanita Mushroom Moss",
+    "Snowdrop Bulbs Glass",
+    "Chibi Frost Kirin"
   ],
   "history": [
     {
@@ -2070,7 +2079,34 @@
       "fb_post_id": "122122705647508656",
       "scheduled_for": "12/21/2026, 10:30:00 PM",
       "comment_posted": true
+    },
+    {
+      "date": "2026-12-22T19:22:25.833Z",
+      "subject": "Amanita Mushroom Moss",
+      "filename": "amanita_mushroom_moss_2026-12-22.jpg",
+      "driveFileId": "1zgEgl4ua8Suopa1jvcQmhimumQnhTCC6",
+      "fb_post_id": "1298820806658884_122122867743508656",
+      "scheduled_for": "LIVE (Morning)",
+      "comment_posted": true
+    },
+    {
+      "date": "2026-12-22T19:22:31.619Z",
+      "subject": "Snowdrop Bulbs Glass",
+      "filename": "snowdrop_bulbs_glass_2026-12-22.jpg",
+      "driveFileId": "1oYm-_43x0UJo5Vb6B_Kna0nrdIYywlS1",
+      "fb_post_id": "122122867857508656",
+      "scheduled_for": "12/22/2026, 9:22:16 PM",
+      "comment_posted": false
+    },
+    {
+      "date": "2026-12-22T19:22:36.415Z",
+      "subject": "Chibi Frost Kirin",
+      "filename": "chibi_frost_kirin_2026-12-20.jpg",
+      "driveFileId": "1_daMioLXytkg5C_bQynX1bjsaV7AKxJL",
+      "fb_post_id": "122122867917508656",
+      "scheduled_for": "12/22/2026, 10:30:00 PM",
+      "comment_posted": false
     }
   ],
-  "lastPipelineDate": "2026-12-21"
+  "lastPipelineDate": "2026-12-22"
 }
