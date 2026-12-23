@@ -175,7 +175,10 @@
     "1OgYDzT8O8HMknmgHD1ogljPdwaHniVvt",
     "1zgEgl4ua8Suopa1jvcQmhimumQnhTCC6",
     "1oYm-_43x0UJo5Vb6B_Kna0nrdIYywlS1",
-    "1_daMioLXytkg5C_bQynX1bjsaV7AKxJL"
+    "1_daMioLXytkg5C_bQynX1bjsaV7AKxJL",
+    "1OZzngfTnTsiJgrOkX-aXLms9x6gL0noe",
+    "1B4h3iG0qvvg2X1XafPBYZ1DmzYf_vti9",
+    "1ZNiQrxwTkKYltqS0JO7B7h8T3CXPrQ8M"
   ],
   "postedFilenames": [
     "sunflower_2026-10-13.jpg",
@@ -352,9 +355,12 @@
     "red_panda_persimmon_2026-12-21.jpg",
     "amanita_mushroom_moss_2026-12-22.jpg",
     "snowdrop_bulbs_glass_2026-12-22.jpg",
-    "chibi_frost_kirin_2026-12-20.jpg"
+    "chibi_frost_kirin_2026-12-20.jpg",
+    "snowy_owl_pinecone_2026-12-21.jpg",
+    "buche_de_noel_slice_2026-12-23.jpg",
+    "winter_camellia_vase_2026-12-22.jpg"
   ],
-  "lastUpdated": "2026-12-22T19:22:36.415Z",
+  "lastUpdated": "2026-12-23T19:01:54.218Z",
   "postedSubjects": [
     "Sunflower",
     "Kitten",
@@ -530,7 +536,10 @@
     "Red Panda Persimmon",
     "Amanita Mushroom Moss",
     "Snowdrop Bulbs Glass",
-    "Chibi Frost Kirin"
+    "Chibi Frost Kirin",
+    "Snowy Owl Pinecone",
+    "Buche De Noel Slice",
+    "Winter Camellia Vase"
   ],
   "history": [
     {
@@ -2106,7 +2115,34 @@
       "fb_post_id": "122122867917508656",
       "scheduled_for": "12/22/2026, 10:30:00 PM",
       "comment_posted": true
+    },
+    {
+      "date": "2026-12-23T19:01:44.350Z",
+      "subject": "Snowy Owl Pinecone",
+      "filename": "snowy_owl_pinecone_2026-12-21.jpg",
+      "driveFileId": "1OZzngfTnTsiJgrOkX-aXLms9x6gL0noe",
+      "fb_post_id": "1298820806658884_122123124111508656",
+      "scheduled_for": "LIVE (Morning)",
+      "comment_posted": true
+    },
+    {
+      "date": "2026-12-23T19:01:49.285Z",
+      "subject": "Buche De Noel Slice",
+      "filename": "buche_de_noel_slice_2026-12-23.jpg",
+      "driveFileId": "1B4h3iG0qvvg2X1XafPBYZ1DmzYf_vti9",
+      "fb_post_id": "122123124213508656",
+      "scheduled_for": "12/23/2026, 9:01:35 PM",
+      "comment_posted": false
+    },
+    {
+      "date": "2026-12-23T19:01:54.218Z",
+      "subject": "Winter Camellia Vase",
+      "filename": "winter_camellia_vase_2026-12-22.jpg",
+      "driveFileId": "1ZNiQrxwTkKYltqS0JO7B7h8T3CXPrQ8M",
+      "fb_post_id": "122123124261508656",
+      "scheduled_for": "12/23/2026, 10:30:00 PM",
+      "comment_posted": false
     }
   ],
-  "lastPipelineDate": "2026-12-22"
+  "lastPipelineDate": "2026-12-23"
 }
