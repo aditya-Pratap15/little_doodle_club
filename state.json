@@ -178,7 +178,10 @@
     "1_daMioLXytkg5C_bQynX1bjsaV7AKxJL",
     "1OZzngfTnTsiJgrOkX-aXLms9x6gL0noe",
     "1B4h3iG0qvvg2X1XafPBYZ1DmzYf_vti9",
-    "1ZNiQrxwTkKYltqS0JO7B7h8T3CXPrQ8M"
+    "1ZNiQrxwTkKYltqS0JO7B7h8T3CXPrQ8M",
+    "1AmbNAqHmpuZME70EAfACtGNiImZq6rDp",
+    "1aQzPhiCuqXuqlJBI_1xzkcZ1C-3vgNhg",
+    "1hJ6nK4Eo9hLnFTYeJ01Bw4eIqq2au3Io"
   ],
   "postedFilenames": [
     "sunflower_2026-10-13.jpg",
@@ -358,9 +361,12 @@
     "chibi_frost_kirin_2026-12-20.jpg",
     "snowy_owl_pinecone_2026-12-21.jpg",
     "buche_de_noel_slice_2026-12-23.jpg",
-    "winter_camellia_vase_2026-12-22.jpg"
+    "winter_camellia_vase_2026-12-22.jpg",
+    "origami_reindeer_star_2026-12-24.jpg",
+    "cinnamon_roll_skillet_2026-12-23.jpg",
+    "snowy_cabin_lantern_2026-12-24.jpg"
   ],
-  "lastUpdated": "2026-12-23T19:01:54.218Z",
+  "lastUpdated": "2026-12-24T18:47:15.014Z",
   "postedSubjects": [
     "Sunflower",
     "Kitten",
@@ -539,7 +545,10 @@
     "Chibi Frost Kirin",
     "Snowy Owl Pinecone",
     "Buche De Noel Slice",
-    "Winter Camellia Vase"
+    "Winter Camellia Vase",
+    "Origami Reindeer Star",
+    "Cinnamon Roll Skillet",
+    "Snowy Cabin Lantern"
   ],
   "history": [
     {
@@ -2142,7 +2151,34 @@
       "fb_post_id": "122123124261508656",
       "scheduled_for": "12/23/2026, 10:30:00 PM",
       "comment_posted": true
+    },
+    {
+      "date": "2026-12-24T18:47:04.799Z",
+      "subject": "Origami Reindeer Star",
+      "filename": "origami_reindeer_star_2026-12-24.jpg",
+      "driveFileId": "1AmbNAqHmpuZME70EAfACtGNiImZq6rDp",
+      "fb_post_id": "1298820806658884_122123309019508656",
+      "scheduled_for": "LIVE (Morning)",
+      "comment_posted": true
+    },
+    {
+      "date": "2026-12-24T18:47:10.183Z",
+      "subject": "Cinnamon Roll Skillet",
+      "filename": "cinnamon_roll_skillet_2026-12-23.jpg",
+      "driveFileId": "1aQzPhiCuqXuqlJBI_1xzkcZ1C-3vgNhg",
+      "fb_post_id": "122123309121508656",
+      "scheduled_for": "12/24/2026, 8:46:55 PM",
+      "comment_posted": false
+    },
+    {
+      "date": "2026-12-24T18:47:15.014Z",
+      "subject": "Snowy Cabin Lantern",
+      "filename": "snowy_cabin_lantern_2026-12-24.jpg",
+      "driveFileId": "1hJ6nK4Eo9hLnFTYeJ01Bw4eIqq2au3Io",
+      "fb_post_id": "122123309181508656",
+      "scheduled_for": "12/24/2026, 10:30:00 PM",
+      "comment_posted": false
     }
   ],
-  "lastPipelineDate": "2026-12-23"
+  "lastPipelineDate": "2026-12-24"
 }
