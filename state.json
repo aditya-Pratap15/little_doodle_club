@@ -181,7 +181,9 @@
     "1ZNiQrxwTkKYltqS0JO7B7h8T3CXPrQ8M",
     "1AmbNAqHmpuZME70EAfACtGNiImZq6rDp",
     "1aQzPhiCuqXuqlJBI_1xzkcZ1C-3vgNhg",
-    "1hJ6nK4Eo9hLnFTYeJ01Bw4eIqq2au3Io"
+    "1hJ6nK4Eo9hLnFTYeJ01Bw4eIqq2au3Io",
+    "1qAYwrifu0JeZuzGt9uMLbmyVGtMSrCv1",
+    "1PFyRWHq759Tj_XmvO_nNnpm5imf6jHFN"
   ],
   "postedFilenames": [
     "sunflower_2026-10-13.jpg",
@@ -364,9 +366,11 @@
     "winter_camellia_vase_2026-12-22.jpg",
     "origami_reindeer_star_2026-12-24.jpg",
     "cinnamon_roll_skillet_2026-12-23.jpg",
-    "snowy_cabin_lantern_2026-12-24.jpg"
+    "snowy_cabin_lantern_2026-12-24.jpg",
+    "crowned_seahorse_coral_2026-12-25.jpg",
+    "sea_otter_shell_2026-12-25.jpg"
   ],
-  "lastUpdated": "2026-12-24T18:47:15.014Z",
+  "lastUpdated": "2026-12-25T18:44:48.168Z",
   "postedSubjects": [
     "Sunflower",
     "Kitten",
@@ -548,7 +552,9 @@
     "Winter Camellia Vase",
     "Origami Reindeer Star",
     "Cinnamon Roll Skillet",
-    "Snowy Cabin Lantern"
+    "Snowy Cabin Lantern",
+    "Crowned Seahorse Coral",
+    "Sea Otter Shell"
   ],
   "history": [
     {
@@ -2178,7 +2184,25 @@
       "fb_post_id": "122123309181508656",
       "scheduled_for": "12/24/2026, 10:30:00 PM",
       "comment_posted": true
+    },
+    {
+      "date": "2026-12-25T18:44:43.174Z",
+      "subject": "Crowned Seahorse Coral",
+      "filename": "crowned_seahorse_coral_2026-12-25.jpg",
+      "driveFileId": "1qAYwrifu0JeZuzGt9uMLbmyVGtMSrCv1",
+      "fb_post_id": "1298820806658884_122123490543508656",
+      "scheduled_for": "LIVE (Morning)",
+      "comment_posted": true
+    },
+    {
+      "date": "2026-12-25T18:44:48.168Z",
+      "subject": "Sea Otter Shell",
+      "filename": "sea_otter_shell_2026-12-25.jpg",
+      "driveFileId": "1PFyRWHq759Tj_XmvO_nNnpm5imf6jHFN",
+      "fb_post_id": "122123490627508656",
+      "scheduled_for": "12/25/2026, 8:44:33 PM",
+      "comment_posted": false
     }
   ],
-  "lastPipelineDate": "2026-12-24"
+  "lastPipelineDate": "2026-12-25"
 }

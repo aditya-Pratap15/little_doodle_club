@@ -1,26 +1,19 @@
 {
-  "fetchedAt": "2026-12-24T18:46:54.736Z",
+  "fetchedAt": "2026-12-25T18:44:32.870Z",
   "doodles": [
     {
-      "driveFileId": "1AmbNAqHmpuZME70EAfACtGNiImZq6rDp",
-      "filename": "origami_reindeer_star_2026-12-24.jpg",
-      "subject": "Origami Reindeer Star",
-      "rawImagePath": "incoming_doodles/origami_reindeer_star_2026-12-24.jpg",
-      "createdTime": "2026-12-24T01:05:41.746Z"
+      "driveFileId": "1qAYwrifu0JeZuzGt9uMLbmyVGtMSrCv1",
+      "filename": "crowned_seahorse_coral_2026-12-25.jpg",
+      "subject": "Crowned Seahorse Coral",
+      "rawImagePath": "incoming_doodles/crowned_seahorse_coral_2026-12-25.jpg",
+      "createdTime": "2026-12-25T01:20:11.299Z"
     },
     {
-      "driveFileId": "1aQzPhiCuqXuqlJBI_1xzkcZ1C-3vgNhg",
-      "filename": "cinnamon_roll_skillet_2026-12-23.jpg",
-      "subject": "Cinnamon Roll Skillet",
-      "rawImagePath": "incoming_doodles/cinnamon_roll_skillet_2026-12-23.jpg",
-      "createdTime": "2026-12-23T00:57:09.018Z"
-    },
-    {
-      "driveFileId": "1hJ6nK4Eo9hLnFTYeJ01Bw4eIqq2au3Io",
-      "filename": "snowy_cabin_lantern_2026-12-24.jpg",
-      "subject": "Snowy Cabin Lantern",
-      "rawImagePath": "incoming_doodles/snowy_cabin_lantern_2026-12-24.jpg",
-      "createdTime": "2026-12-24T01:05:45.686Z"
+      "driveFileId": "1PFyRWHq759Tj_XmvO_nNnpm5imf6jHFN",
+      "filename": "sea_otter_shell_2026-12-25.jpg",
+      "subject": "Sea Otter Shell",
+      "rawImagePath": "incoming_doodles/sea_otter_shell_2026-12-25.jpg",
+      "createdTime": "2026-12-25T01:20:01.959Z"
     }
   ]
 }
