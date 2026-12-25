@@ -25,7 +25,8 @@
       "fb_post_id": "122123490627508656",
       "photo_id": "122123490627508656",
       "scheduled_publish_time": 1798231473,
-      "comment_posted": false
+      "comment_posted": true,
+      "comment_id": "122123490627508656_1718729739889158"
     }
   ]
 }
