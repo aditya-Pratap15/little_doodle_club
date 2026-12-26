@@ -183,7 +183,10 @@
     "1aQzPhiCuqXuqlJBI_1xzkcZ1C-3vgNhg",
     "1hJ6nK4Eo9hLnFTYeJ01Bw4eIqq2au3Io",
     "1qAYwrifu0JeZuzGt9uMLbmyVGtMSrCv1",
-    "1PFyRWHq759Tj_XmvO_nNnpm5imf6jHFN"
+    "1PFyRWHq759Tj_XmvO_nNnpm5imf6jHFN",
+    "10qZaOnUwB6lYyCvlhvd8N4tqhrLr-156",
+    "1n0kzGuf81P9Zf6wJsFOso5dtDjP-TqcL",
+    "1BvrIs1L9hA3zO8ETyIcRCak_7WOknwmS"
   ],
   "postedFilenames": [
     "sunflower_2026-10-13.jpg",
@@ -368,9 +371,12 @@
     "cinnamon_roll_skillet_2026-12-23.jpg",
     "snowy_cabin_lantern_2026-12-24.jpg",
     "crowned_seahorse_coral_2026-12-25.jpg",
-    "sea_otter_shell_2026-12-25.jpg"
+    "sea_otter_shell_2026-12-25.jpg",
+    "wooden_toy_train_2026-12-26.jpg",
+    "vintage_scooter_basket_2026-12-26.jpg",
+    "brass_kerosene_lantern_2026-12-26.jpg"
   ],
-  "lastUpdated": "2026-12-25T18:44:48.168Z",
+  "lastUpdated": "2026-12-26T17:41:48.885Z",
   "postedSubjects": [
     "Sunflower",
     "Kitten",
@@ -554,7 +560,10 @@
     "Cinnamon Roll Skillet",
     "Snowy Cabin Lantern",
     "Crowned Seahorse Coral",
-    "Sea Otter Shell"
+    "Sea Otter Shell",
+    "Wooden Toy Train",
+    "Vintage Scooter Basket",
+    "Brass Kerosene Lantern"
   ],
   "history": [
     {
@@ -2202,7 +2211,34 @@
       "fb_post_id": "122123490627508656",
       "scheduled_for": "12/25/2026, 8:44:33 PM",
       "comment_posted": true
+    },
+    {
+      "date": "2026-12-26T17:41:40.012Z",
+      "subject": "Wooden Toy Train",
+      "filename": "wooden_toy_train_2026-12-26.jpg",
+      "driveFileId": "10qZaOnUwB6lYyCvlhvd8N4tqhrLr-156",
+      "fb_post_id": "1298820806658884_122123656035508656",
+      "scheduled_for": "LIVE (Morning)",
+      "comment_posted": true
+    },
+    {
+      "date": "2026-12-26T17:41:44.359Z",
+      "subject": "Vintage Scooter Basket",
+      "filename": "vintage_scooter_basket_2026-12-26.jpg",
+      "driveFileId": "1n0kzGuf81P9Zf6wJsFOso5dtDjP-TqcL",
+      "fb_post_id": "122123656131508656",
+      "scheduled_for": "12/26/2026, 7:41:32 PM",
+      "comment_posted": false
+    },
+    {
+      "date": "2026-12-26T17:41:48.885Z",
+      "subject": "Brass Kerosene Lantern",
+      "filename": "brass_kerosene_lantern_2026-12-26.jpg",
+      "driveFileId": "1BvrIs1L9hA3zO8ETyIcRCak_7WOknwmS",
+      "fb_post_id": "122123656185508656",
+      "scheduled_for": "12/26/2026, 10:30:00 PM",
+      "comment_posted": false
     }
   ],
-  "lastPipelineDate": "2026-12-25"
+  "lastPipelineDate": "2026-12-26"
 }

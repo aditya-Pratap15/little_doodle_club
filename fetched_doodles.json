@@ -1,19 +1,26 @@
 {
-  "fetchedAt": "2026-12-25T18:44:32.870Z",
+  "fetchedAt": "2026-12-26T17:41:32.313Z",
   "doodles": [
     {
-      "driveFileId": "1qAYwrifu0JeZuzGt9uMLbmyVGtMSrCv1",
-      "filename": "crowned_seahorse_coral_2026-12-25.jpg",
-      "subject": "Crowned Seahorse Coral",
-      "rawImagePath": "incoming_doodles/crowned_seahorse_coral_2026-12-25.jpg",
-      "createdTime": "2026-12-25T01:20:11.299Z"
+      "driveFileId": "10qZaOnUwB6lYyCvlhvd8N4tqhrLr-156",
+      "filename": "wooden_toy_train_2026-12-26.jpg",
+      "subject": "Wooden Toy Train",
+      "rawImagePath": "incoming_doodles/wooden_toy_train_2026-12-26.jpg",
+      "createdTime": "2026-12-26T01:11:50.451Z"
     },
     {
-      "driveFileId": "1PFyRWHq759Tj_XmvO_nNnpm5imf6jHFN",
-      "filename": "sea_otter_shell_2026-12-25.jpg",
-      "subject": "Sea Otter Shell",
-      "rawImagePath": "incoming_doodles/sea_otter_shell_2026-12-25.jpg",
-      "createdTime": "2026-12-25T01:20:01.959Z"
+      "driveFileId": "1n0kzGuf81P9Zf6wJsFOso5dtDjP-TqcL",
+      "filename": "vintage_scooter_basket_2026-12-26.jpg",
+      "subject": "Vintage Scooter Basket",
+      "rawImagePath": "incoming_doodles/vintage_scooter_basket_2026-12-26.jpg",
+      "createdTime": "2026-12-26T01:11:41.655Z"
+    },
+    {
+      "driveFileId": "1BvrIs1L9hA3zO8ETyIcRCak_7WOknwmS",
+      "filename": "brass_kerosene_lantern_2026-12-26.jpg",
+      "subject": "Brass Kerosene Lantern",
+      "rawImagePath": "incoming_doodles/brass_kerosene_lantern_2026-12-26.jpg",
+      "createdTime": "2026-12-26T01:11:46.207Z"
     }
   ]
 }
