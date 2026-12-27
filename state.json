@@ -186,7 +186,10 @@
     "1PFyRWHq759Tj_XmvO_nNnpm5imf6jHFN",
     "10qZaOnUwB6lYyCvlhvd8N4tqhrLr-156",
     "1n0kzGuf81P9Zf6wJsFOso5dtDjP-TqcL",
-    "1BvrIs1L9hA3zO8ETyIcRCak_7WOknwmS"
+    "1BvrIs1L9hA3zO8ETyIcRCak_7WOknwmS",
+    "11J4sVDoIMlklnwtKC7Xf7DLa7nI1xa3i",
+    "1TsXeKpCozC-Y_909E3X84PxmaI5MHhfr",
+    "1vWo6pIm6C2RMMm4diR6lNzRKHarrB9dU"
   ],
   "postedFilenames": [
     "sunflower_2026-10-13.jpg",
@@ -374,9 +377,12 @@
     "sea_otter_shell_2026-12-25.jpg",
     "wooden_toy_train_2026-12-26.jpg",
     "vintage_scooter_basket_2026-12-26.jpg",
-    "brass_kerosene_lantern_2026-12-26.jpg"
+    "brass_kerosene_lantern_2026-12-26.jpg",
+    "moss_dragon_acorn_2026-12-27.jpg",
+    "celestial_moon_bunny_2026-12-27.jpg",
+    "chibi_hippocampus_pearl_2026-12-27.jpg"
   ],
-  "lastUpdated": "2026-12-26T17:41:48.885Z",
+  "lastUpdated": "2026-12-27T18:05:57.365Z",
   "postedSubjects": [
     "Sunflower",
     "Kitten",
@@ -563,7 +569,10 @@
     "Sea Otter Shell",
     "Wooden Toy Train",
     "Vintage Scooter Basket",
-    "Brass Kerosene Lantern"
+    "Brass Kerosene Lantern",
+    "Moss Dragon Acorn",
+    "Celestial Moon Bunny",
+    "Chibi Hippocampus Pearl"
   ],
   "history": [
     {
@@ -2238,7 +2247,34 @@
       "fb_post_id": "122123656185508656",
       "scheduled_for": "12/26/2026, 10:30:00 PM",
       "comment_posted": true
+    },
+    {
+      "date": "2026-12-27T18:05:46.418Z",
+      "subject": "Moss Dragon Acorn",
+      "filename": "moss_dragon_acorn_2026-12-27.jpg",
+      "driveFileId": "11J4sVDoIMlklnwtKC7Xf7DLa7nI1xa3i",
+      "fb_post_id": "1298820806658884_122123893293508656",
+      "scheduled_for": "LIVE (Morning)",
+      "comment_posted": true
+    },
+    {
+      "date": "2026-12-27T18:05:51.637Z",
+      "subject": "Celestial Moon Bunny",
+      "filename": "celestial_moon_bunny_2026-12-27.jpg",
+      "driveFileId": "1TsXeKpCozC-Y_909E3X84PxmaI5MHhfr",
+      "fb_post_id": "122123893377508656",
+      "scheduled_for": "12/27/2026, 8:05:35 PM",
+      "comment_posted": false
+    },
+    {
+      "date": "2026-12-27T18:05:57.365Z",
+      "subject": "Chibi Hippocampus Pearl",
+      "filename": "chibi_hippocampus_pearl_2026-12-27.jpg",
+      "driveFileId": "1vWo6pIm6C2RMMm4diR6lNzRKHarrB9dU",
+      "fb_post_id": "122123893527508656",
+      "scheduled_for": "12/27/2026, 10:30:00 PM",
+      "comment_posted": false
     }
   ],
-  "lastPipelineDate": "2026-12-26"
+  "lastPipelineDate": "2026-12-27"
 }
