@@ -189,7 +189,10 @@
     "1BvrIs1L9hA3zO8ETyIcRCak_7WOknwmS",
     "11J4sVDoIMlklnwtKC7Xf7DLa7nI1xa3i",
     "1TsXeKpCozC-Y_909E3X84PxmaI5MHhfr",
-    "1vWo6pIm6C2RMMm4diR6lNzRKHarrB9dU"
+    "1vWo6pIm6C2RMMm4diR6lNzRKHarrB9dU",
+    "1dzA_p6SSHcak5PWqwVDyVrst8opxnLM7",
+    "1nubIqIcF6BXZViFyPqdrBTgUdKZdfu26",
+    "1WXACIgqOfIawxYQ4dGBytooYX0ZLdVAh"
   ],
   "postedFilenames": [
     "sunflower_2026-10-13.jpg",
@@ -380,9 +383,12 @@
     "brass_kerosene_lantern_2026-12-26.jpg",
     "moss_dragon_acorn_2026-12-27.jpg",
     "celestial_moon_bunny_2026-12-27.jpg",
-    "chibi_hippocampus_pearl_2026-12-27.jpg"
+    "chibi_hippocampus_pearl_2026-12-27.jpg",
+    "japanese_macaque_cedar_2026-12-28.jpg",
+    "siberian_chipmunk_walnut_2026-12-28.jpg",
+    "arctic_fox_snowberry_2026-12-28.jpg"
   ],
-  "lastUpdated": "2026-12-27T18:05:57.365Z",
+  "lastUpdated": "2026-12-28T22:31:20.546Z",
   "postedSubjects": [
     "Sunflower",
     "Kitten",
@@ -572,7 +578,10 @@
     "Brass Kerosene Lantern",
     "Moss Dragon Acorn",
     "Celestial Moon Bunny",
-    "Chibi Hippocampus Pearl"
+    "Chibi Hippocampus Pearl",
+    "Japanese Macaque Cedar",
+    "Siberian Chipmunk Walnut",
+    "Arctic Fox Snowberry"
   ],
   "history": [
     {
@@ -2274,7 +2283,34 @@
       "fb_post_id": "122123893527508656",
       "scheduled_for": "12/27/2026, 10:30:00 PM",
       "comment_posted": true
+    },
+    {
+      "date": "2026-12-28T22:31:11.162Z",
+      "subject": "Japanese Macaque Cedar",
+      "filename": "japanese_macaque_cedar_2026-12-28.jpg",
+      "driveFileId": "1dzA_p6SSHcak5PWqwVDyVrst8opxnLM7",
+      "fb_post_id": "1298820806658884_122124104241508656",
+      "scheduled_for": "LIVE (Morning)",
+      "comment_posted": true
+    },
+    {
+      "date": "2026-12-28T22:31:15.861Z",
+      "subject": "Siberian Chipmunk Walnut",
+      "filename": "siberian_chipmunk_walnut_2026-12-28.jpg",
+      "driveFileId": "1nubIqIcF6BXZViFyPqdrBTgUdKZdfu26",
+      "fb_post_id": "122124104331508656",
+      "scheduled_for": "12/29/2026, 12:31:03 AM",
+      "comment_posted": false
+    },
+    {
+      "date": "2026-12-28T22:31:20.546Z",
+      "subject": "Arctic Fox Snowberry",
+      "filename": "arctic_fox_snowberry_2026-12-28.jpg",
+      "driveFileId": "1WXACIgqOfIawxYQ4dGBytooYX0ZLdVAh",
+      "fb_post_id": "122124104385508656",
+      "scheduled_for": "12/29/2026, 3:31:03 AM",
+      "comment_posted": false
     }
   ],
-  "lastPipelineDate": "2026-12-27"
+  "lastPipelineDate": "2026-12-28"
 }
