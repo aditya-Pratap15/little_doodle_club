@@ -192,7 +192,10 @@
     "1vWo6pIm6C2RMMm4diR6lNzRKHarrB9dU",
     "1dzA_p6SSHcak5PWqwVDyVrst8opxnLM7",
     "1nubIqIcF6BXZViFyPqdrBTgUdKZdfu26",
-    "1WXACIgqOfIawxYQ4dGBytooYX0ZLdVAh"
+    "1WXACIgqOfIawxYQ4dGBytooYX0ZLdVAh",
+    "1qRM8DOCK3bKlZgylGZex36wdw0993LtZ",
+    "1ff9v4MbdYww9JchMThfO5CmXeoytLtwP",
+    "1-5fC7qD9wX8pDqlpy-pRQMJh9jNehAmf"
   ],
   "postedFilenames": [
     "sunflower_2026-10-13.jpg",
@@ -386,9 +389,12 @@
     "chibi_hippocampus_pearl_2026-12-27.jpg",
     "japanese_macaque_cedar_2026-12-28.jpg",
     "siberian_chipmunk_walnut_2026-12-28.jpg",
-    "arctic_fox_snowberry_2026-12-28.jpg"
+    "arctic_fox_snowberry_2026-12-28.jpg",
+    "paperwhite_narcissus_pot_2026-12-29.jpg",
+    "blue_spruce_pinecone_2026-12-29.jpg",
+    "winter_holly_branch_2026-12-29.jpg"
   ],
-  "lastUpdated": "2026-12-28T22:31:20.546Z",
+  "lastUpdated": "2026-12-29T20:00:14.552Z",
   "postedSubjects": [
     "Sunflower",
     "Kitten",
@@ -581,7 +587,10 @@
     "Chibi Hippocampus Pearl",
     "Japanese Macaque Cedar",
     "Siberian Chipmunk Walnut",
-    "Arctic Fox Snowberry"
+    "Arctic Fox Snowberry",
+    "Paperwhite Narcissus Pot",
+    "Blue Spruce Pinecone",
+    "Winter Holly Branch"
   ],
   "history": [
     {
@@ -2310,7 +2319,34 @@
       "fb_post_id": "122124104385508656",
       "scheduled_for": "12/29/2026, 3:31:03 AM",
       "comment_posted": true
+    },
+    {
+      "date": "2026-12-29T20:00:06.116Z",
+      "subject": "Paperwhite Narcissus Pot",
+      "filename": "paperwhite_narcissus_pot_2026-12-29.jpg",
+      "driveFileId": "1qRM8DOCK3bKlZgylGZex36wdw0993LtZ",
+      "fb_post_id": "1298820806658884_122124355857508656",
+      "scheduled_for": "LIVE (Morning)",
+      "comment_posted": true
+    },
+    {
+      "date": "2026-12-29T20:00:10.224Z",
+      "subject": "Blue Spruce Pinecone",
+      "filename": "blue_spruce_pinecone_2026-12-29.jpg",
+      "driveFileId": "1ff9v4MbdYww9JchMThfO5CmXeoytLtwP",
+      "fb_post_id": "122124355953508656",
+      "scheduled_for": "12/29/2026, 9:59:58 PM",
+      "comment_posted": false
+    },
+    {
+      "date": "2026-12-29T20:00:14.552Z",
+      "subject": "Winter Holly Branch",
+      "filename": "winter_holly_branch_2026-12-29.jpg",
+      "driveFileId": "1-5fC7qD9wX8pDqlpy-pRQMJh9jNehAmf",
+      "fb_post_id": "122124356013508656",
+      "scheduled_for": "12/29/2026, 10:30:00 PM",
+      "comment_posted": false
     }
   ],
-  "lastPipelineDate": "2026-12-28"
+  "lastPipelineDate": "2026-12-29"
 }
