@@ -1,26 +1,19 @@
 {
-  "fetchedAt": "2026-12-29T19:59:58.533Z",
+  "fetchedAt": "2026-12-30T19:35:56.278Z",
   "doodles": [
     {
-      "driveFileId": "1qRM8DOCK3bKlZgylGZex36wdw0993LtZ",
-      "filename": "paperwhite_narcissus_pot_2026-12-29.jpg",
-      "subject": "Paperwhite Narcissus Pot",
-      "rawImagePath": "incoming_doodles/paperwhite_narcissus_pot_2026-12-29.jpg",
-      "createdTime": "2026-12-29T00:42:58.418Z"
+      "driveFileId": "1x2Pdpp7kc-asQmYxGFClUuQwEdeICTr2",
+      "filename": "tonkotsu_ramen_bowl_2026-12-30.jpg",
+      "subject": "Tonkotsu Ramen Bowl",
+      "rawImagePath": "incoming_doodles/tonkotsu_ramen_bowl_2026-12-30.jpg",
+      "createdTime": "2026-12-30T00:37:52.171Z"
     },
     {
-      "driveFileId": "1ff9v4MbdYww9JchMThfO5CmXeoytLtwP",
-      "filename": "blue_spruce_pinecone_2026-12-29.jpg",
-      "subject": "Blue Spruce Pinecone",
-      "rawImagePath": "incoming_doodles/blue_spruce_pinecone_2026-12-29.jpg",
-      "createdTime": "2026-12-29T00:42:54.168Z"
-    },
-    {
-      "driveFileId": "1-5fC7qD9wX8pDqlpy-pRQMJh9jNehAmf",
-      "filename": "winter_holly_branch_2026-12-29.jpg",
-      "subject": "Winter Holly Branch",
-      "rawImagePath": "incoming_doodles/winter_holly_branch_2026-12-29.jpg",
-      "createdTime": "2026-12-29T00:42:48.877Z"
+      "driveFileId": "1a0toKbK-X-rVYUARco_j0zp7v6VH2zG2",
+      "filename": "blueberry_scone_plate_2026-12-30.jpg",
+      "subject": "Blueberry Scone Plate",
+      "rawImagePath": "incoming_doodles/blueberry_scone_plate_2026-12-30.jpg",
+      "createdTime": "2026-12-30T00:37:58.122Z"
     }
   ]
 }
