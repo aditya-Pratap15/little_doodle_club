@@ -25,7 +25,8 @@
       "fb_post_id": "122124727917508656",
       "photo_id": "122124727917508656",
       "scheduled_publish_time": 1798754019,
-      "comment_posted": false
+      "comment_posted": true,
+      "comment_id": "122124727917508656_1748552953647346"
     },
     {
       "driveFileId": "1n_bm1wmvK3YulZBtRGfreB7ixPFnGjvD",
@@ -37,7 +38,8 @@
       "fb_post_id": "122124727983508656",
       "photo_id": "122124727983508656",
       "scheduled_publish_time": 1798756200,
-      "comment_posted": false
+      "comment_posted": true,
+      "comment_id": "122124727983508656_1699518165138993"
     }
   ]
 }
