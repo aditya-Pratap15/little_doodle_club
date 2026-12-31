@@ -197,7 +197,10 @@
     "1ff9v4MbdYww9JchMThfO5CmXeoytLtwP",
     "1-5fC7qD9wX8pDqlpy-pRQMJh9jNehAmf",
     "1x2Pdpp7kc-asQmYxGFClUuQwEdeICTr2",
-    "1a0toKbK-X-rVYUARco_j0zp7v6VH2zG2"
+    "1a0toKbK-X-rVYUARco_j0zp7v6VH2zG2",
+    "1TMNEphmBojhIY2_RGhCXi4Bm9l_1VE-F",
+    "1XUL83g_lfnHGQl-1V9ykorhSjZb9Ld8M",
+    "1n_bm1wmvK3YulZBtRGfreB7ixPFnGjvD"
   ],
   "postedFilenames": [
     "sunflower_2026-10-13.jpg",
@@ -396,9 +399,12 @@
     "blue_spruce_pinecone_2026-12-29.jpg",
     "winter_holly_branch_2026-12-29.jpg",
     "tonkotsu_ramen_bowl_2026-12-30.jpg",
-    "blueberry_scone_plate_2026-12-30.jpg"
+    "blueberry_scone_plate_2026-12-30.jpg",
+    "mountain_snow_globe_2026-12-31.jpg",
+    "ocean_wave_bottle_2026-12-31.jpg",
+    "origami_crane_lotus_2026-12-31.jpg"
   ],
-  "lastUpdated": "2026-12-30T19:36:10.504Z",
+  "lastUpdated": "2026-12-31T19:53:56.994Z",
   "postedSubjects": [
     "Sunflower",
     "Kitten",
@@ -596,7 +602,10 @@
     "Blue Spruce Pinecone",
     "Winter Holly Branch",
     "Tonkotsu Ramen Bowl",
-    "Blueberry Scone Plate"
+    "Blueberry Scone Plate",
+    "Mountain Snow Globe",
+    "Ocean Wave Bottle",
+    "Origami Crane Lotus"
   ],
   "history": [
     {
@@ -2370,7 +2379,34 @@
       "fb_post_id": "122124527229508656",
       "scheduled_for": "12/30/2026, 9:35:56 PM",
       "comment_posted": true
+    },
+    {
+      "date": "2026-12-31T19:53:47.713Z",
+      "subject": "Mountain Snow Globe",
+      "filename": "mountain_snow_globe_2026-12-31.jpg",
+      "driveFileId": "1TMNEphmBojhIY2_RGhCXi4Bm9l_1VE-F",
+      "fb_post_id": "1298820806658884_122124727839508656",
+      "scheduled_for": "LIVE (Morning)",
+      "comment_posted": true
+    },
+    {
+      "date": "2026-12-31T19:53:52.288Z",
+      "subject": "Ocean Wave Bottle",
+      "filename": "ocean_wave_bottle_2026-12-31.jpg",
+      "driveFileId": "1XUL83g_lfnHGQl-1V9ykorhSjZb9Ld8M",
+      "fb_post_id": "122124727917508656",
+      "scheduled_for": "12/31/2026, 9:53:39 PM",
+      "comment_posted": false
+    },
+    {
+      "date": "2026-12-31T19:53:56.994Z",
+      "subject": "Origami Crane Lotus",
+      "filename": "origami_crane_lotus_2026-12-31.jpg",
+      "driveFileId": "1n_bm1wmvK3YulZBtRGfreB7ixPFnGjvD",
+      "fb_post_id": "122124727983508656",
+      "scheduled_for": "12/31/2026, 10:30:00 PM",
+      "comment_posted": false
     }
   ],
-  "lastPipelineDate": "2026-12-30"
+  "lastPipelineDate": "2026-12-31"
 }

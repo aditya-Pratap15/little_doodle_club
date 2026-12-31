@@ -1,19 +1,26 @@
 {
-  "fetchedAt": "2026-12-30T19:35:56.278Z",
+  "fetchedAt": "2026-12-31T19:53:38.915Z",
   "doodles": [
     {
-      "driveFileId": "1x2Pdpp7kc-asQmYxGFClUuQwEdeICTr2",
-      "filename": "tonkotsu_ramen_bowl_2026-12-30.jpg",
-      "subject": "Tonkotsu Ramen Bowl",
-      "rawImagePath": "incoming_doodles/tonkotsu_ramen_bowl_2026-12-30.jpg",
-      "createdTime": "2026-12-30T00:37:52.171Z"
+      "driveFileId": "1TMNEphmBojhIY2_RGhCXi4Bm9l_1VE-F",
+      "filename": "mountain_snow_globe_2026-12-31.jpg",
+      "subject": "Mountain Snow Globe",
+      "rawImagePath": "incoming_doodles/mountain_snow_globe_2026-12-31.jpg",
+      "createdTime": "2026-12-31T01:27:21.428Z"
     },
     {
-      "driveFileId": "1a0toKbK-X-rVYUARco_j0zp7v6VH2zG2",
-      "filename": "blueberry_scone_plate_2026-12-30.jpg",
-      "subject": "Blueberry Scone Plate",
-      "rawImagePath": "incoming_doodles/blueberry_scone_plate_2026-12-30.jpg",
-      "createdTime": "2026-12-30T00:37:58.122Z"
+      "driveFileId": "1XUL83g_lfnHGQl-1V9ykorhSjZb9Ld8M",
+      "filename": "ocean_wave_bottle_2026-12-31.jpg",
+      "subject": "Ocean Wave Bottle",
+      "rawImagePath": "incoming_doodles/ocean_wave_bottle_2026-12-31.jpg",
+      "createdTime": "2026-12-31T01:27:29.842Z"
+    },
+    {
+      "driveFileId": "1n_bm1wmvK3YulZBtRGfreB7ixPFnGjvD",
+      "filename": "origami_crane_lotus_2026-12-31.jpg",
+      "subject": "Origami Crane Lotus",
+      "rawImagePath": "incoming_doodles/origami_crane_lotus_2026-12-31.jpg",
+      "createdTime": "2026-12-31T01:27:25.930Z"
     }
   ]
 }
