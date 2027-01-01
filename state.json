@@ -2432,7 +2432,7 @@
       "driveFileId": "1t9aiVYDAyTDggtvfHBKiDURwxLT_ncIl",
       "fb_post_id": "122124923493508656",
       "scheduled_for": "1/1/2027, 9:54:29 PM",
-      "comment_posted": false
+      "comment_posted": true
     },
     {
       "date": "2027-01-01T19:54:49.186Z",
@@ -2441,7 +2441,7 @@
       "driveFileId": "1tn86VY_BDjgiSAZ_VGW1YYTb5IfXqTmO",
       "fb_post_id": "122124923589508656",
       "scheduled_for": "1/1/2027, 10:30:00 PM",
-      "comment_posted": false
+      "comment_posted": true
     }
   ],
   "lastPipelineDate": "2027-01-01"
