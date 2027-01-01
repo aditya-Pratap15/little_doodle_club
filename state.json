@@ -200,7 +200,10 @@
     "1a0toKbK-X-rVYUARco_j0zp7v6VH2zG2",
     "1TMNEphmBojhIY2_RGhCXi4Bm9l_1VE-F",
     "1XUL83g_lfnHGQl-1V9ykorhSjZb9Ld8M",
-    "1n_bm1wmvK3YulZBtRGfreB7ixPFnGjvD"
+    "1n_bm1wmvK3YulZBtRGfreB7ixPFnGjvD",
+    "1mf06qxGvHYv4hmAoR6oqQJAHS6QdnAJk",
+    "1t9aiVYDAyTDggtvfHBKiDURwxLT_ncIl",
+    "1tn86VY_BDjgiSAZ_VGW1YYTb5IfXqTmO"
   ],
   "postedFilenames": [
     "sunflower_2026-10-13.jpg",
@@ -402,9 +405,12 @@
     "blueberry_scone_plate_2026-12-30.jpg",
     "mountain_snow_globe_2026-12-31.jpg",
     "ocean_wave_bottle_2026-12-31.jpg",
-    "origami_crane_lotus_2026-12-31.jpg"
+    "origami_crane_lotus_2026-12-31.jpg",
+    "harp_seal_pup_ice_2027-01-01.jpg",
+    "dumbo_octopus_nautilus_2027-01-01.jpg",
+    "bottlenose_dolphin_wave_2027-01-01.jpg"
   ],
-  "lastUpdated": "2026-12-31T19:53:56.994Z",
+  "lastUpdated": "2027-01-01T19:54:49.186Z",
   "postedSubjects": [
     "Sunflower",
     "Kitten",
@@ -605,7 +611,10 @@
     "Blueberry Scone Plate",
     "Mountain Snow Globe",
     "Ocean Wave Bottle",
-    "Origami Crane Lotus"
+    "Origami Crane Lotus",
+    "Harp Seal Pup Ice",
+    "Dumbo Octopus Nautilus",
+    "Bottlenose Dolphin Wave"
   ],
   "history": [
     {
@@ -2406,7 +2415,34 @@
       "fb_post_id": "122124727983508656",
       "scheduled_for": "12/31/2026, 10:30:00 PM",
       "comment_posted": true
+    },
+    {
+      "date": "2027-01-01T19:54:39.271Z",
+      "subject": "Harp Seal Pup Ice",
+      "filename": "harp_seal_pup_ice_2027-01-01.jpg",
+      "driveFileId": "1mf06qxGvHYv4hmAoR6oqQJAHS6QdnAJk",
+      "fb_post_id": "1298820806658884_122124923439508656",
+      "scheduled_for": "LIVE (Morning)",
+      "comment_posted": true
+    },
+    {
+      "date": "2027-01-01T19:54:44.229Z",
+      "subject": "Dumbo Octopus Nautilus",
+      "filename": "dumbo_octopus_nautilus_2027-01-01.jpg",
+      "driveFileId": "1t9aiVYDAyTDggtvfHBKiDURwxLT_ncIl",
+      "fb_post_id": "122124923493508656",
+      "scheduled_for": "1/1/2027, 9:54:29 PM",
+      "comment_posted": false
+    },
+    {
+      "date": "2027-01-01T19:54:49.186Z",
+      "subject": "Bottlenose Dolphin Wave",
+      "filename": "bottlenose_dolphin_wave_2027-01-01.jpg",
+      "driveFileId": "1tn86VY_BDjgiSAZ_VGW1YYTb5IfXqTmO",
+      "fb_post_id": "122124923589508656",
+      "scheduled_for": "1/1/2027, 10:30:00 PM",
+      "comment_posted": false
     }
   ],
-  "lastPipelineDate": "2026-12-31"
+  "lastPipelineDate": "2027-01-01"
 }
